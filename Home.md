@@ -1,3 +1,3 @@
 Welcome to the audio-reverser wiki!
 
-Largely, this exists for the sake of having a [[ScreenshotsPage]]
+(I thought I could add images to this, but I guess not)
